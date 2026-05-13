@@ -1,0 +1,106 @@
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\TaskProcessingAgents.exe
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\TaskProcessingAgents.deps.json
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\TaskProcessingAgents.runtimeconfig.json
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\TaskProcessingAgents.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\TaskProcessingAgents.pdb
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Agents.AI.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Agents.AI.Abstractions.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Agents.AI.OpenAI.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.AI.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.AI.Abstractions.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.AI.OpenAI.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Json.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Physical.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.FileSystemGlobbing.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.Hosting.Abstractions.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\ModelContextProtocol.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\ModelContextProtocol.Core.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\OpenAI.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\System.ClientModel.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\System.Diagnostics.DiagnosticSource.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\System.IO.Pipelines.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\System.Memory.Data.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\System.Net.ServerSentEvents.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\System.Text.Encodings.Web.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\System.Text.Json.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
+E:\Projects\Learning\New folder (2)\obj\Debug\net9.0\TaskProcessingAgents.csproj.AssemblyReference.cache
+E:\Projects\Learning\New folder (2)\obj\Debug\net9.0\TaskProcessingAgents.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\Learning\New folder (2)\obj\Debug\net9.0\TaskProcessingAgents.AssemblyInfoInputs.cache
+E:\Projects\Learning\New folder (2)\obj\Debug\net9.0\TaskProcessingAgents.AssemblyInfo.cs
+E:\Projects\Learning\New folder (2)\obj\Debug\net9.0\TaskProcessingAgents.csproj.CoreCompileInputs.cache
+E:\Projects\Learning\New folder (2)\obj\Debug\net9.0\TaskProc.667FE24A.Up2Date
+E:\Projects\Learning\New folder (2)\obj\Debug\net9.0\TaskProcessingAgents.dll
+E:\Projects\Learning\New folder (2)\obj\Debug\net9.0\refint\TaskProcessingAgents.dll
+E:\Projects\Learning\New folder (2)\obj\Debug\net9.0\TaskProcessingAgents.pdb
+E:\Projects\Learning\New folder (2)\obj\Debug\net9.0\TaskProcessingAgents.genruntimeconfig.cache
+E:\Projects\Learning\New folder (2)\obj\Debug\net9.0\ref\TaskProcessingAgents.dll
+E:\Projects\Learning\New folder (2)\bin\Debug\net9.0\appsettings.json
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\TaskProcessingAgents.exe
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\appsettings.json
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\TaskProcessingAgents.deps.json
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\TaskProcessingAgents.runtimeconfig.json
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\TaskProcessingAgents.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\TaskProcessingAgents.pdb
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Agents.AI.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Agents.AI.Abstractions.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Agents.AI.OpenAI.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.AI.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.AI.Abstractions.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.AI.OpenAI.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Json.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Physical.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.FileSystemGlobbing.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.Hosting.Abstractions.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\ModelContextProtocol.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\ModelContextProtocol.Core.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\OpenAI.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\System.ClientModel.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\System.Diagnostics.DiagnosticSource.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\System.IO.Pipelines.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\System.Memory.Data.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\System.Net.ServerSentEvents.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\System.Text.Encodings.Web.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\System.Text.Json.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
+E:\Projects\Learning\TaskProcessingAgents\obj\Debug\net9.0\TaskProcessingAgents.csproj.AssemblyReference.cache
+E:\Projects\Learning\TaskProcessingAgents\obj\Debug\net9.0\TaskProcessingAgents.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\Learning\TaskProcessingAgents\obj\Debug\net9.0\TaskProcessingAgents.AssemblyInfoInputs.cache
+E:\Projects\Learning\TaskProcessingAgents\obj\Debug\net9.0\TaskProcessingAgents.AssemblyInfo.cs
+E:\Projects\Learning\TaskProcessingAgents\obj\Debug\net9.0\TaskProcessingAgents.csproj.CoreCompileInputs.cache
+E:\Projects\Learning\TaskProcessingAgents\obj\Debug\net9.0\TaskProc.667FE24A.Up2Date
+E:\Projects\Learning\TaskProcessingAgents\obj\Debug\net9.0\TaskProcessingAgents.dll
+E:\Projects\Learning\TaskProcessingAgents\obj\Debug\net9.0\refint\TaskProcessingAgents.dll
+E:\Projects\Learning\TaskProcessingAgents\obj\Debug\net9.0\TaskProcessingAgents.pdb
+E:\Projects\Learning\TaskProcessingAgents\obj\Debug\net9.0\TaskProcessingAgents.genruntimeconfig.cache
+E:\Projects\Learning\TaskProcessingAgents\obj\Debug\net9.0\ref\TaskProcessingAgents.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Google.Protobuf.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.AI.Evaluation.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.Compliance.Abstractions.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.ObjectPool.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.Extensions.VectorData.Abstractions.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\Microsoft.ML.Tokenizers.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\System.Numerics.Tensors.dll
+E:\Projects\Learning\TaskProcessingAgents\bin\Debug\net9.0\System.Threading.Channels.dll
